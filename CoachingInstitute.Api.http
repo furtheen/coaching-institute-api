@@ -1,0 +1,6 @@
+@CoachingInstitute.Api_HostAddress = http://localhost:5032
+
+GET {{CoachingInstitute.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
