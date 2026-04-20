@@ -106,3 +106,7 @@ D:\backends\coachingcentre.API\CoachingInstitute.Api\obj\Debug\net8.0\CoachingIn
 D:\backends\coachingcentre.API\CoachingInstitute.Api\obj\Debug\net8.0\ref\CoachingInstitute.Api.dll
 D:\backends\coachingcentre.API\CoachingInstitute.Api\bin\Debug\net8.0\Npgsql.dll
 D:\backends\coachingcentre.API\CoachingInstitute.Api\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\backends\coachingcentre.API\CoachingInstitute.Api\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\backends\coachingcentre.API\CoachingInstitute.Api\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+D:\backends\coachingcentre.API\CoachingInstitute.Api\bin\Debug\net8.0\Razorpay.dll
+D:\backends\coachingcentre.API\CoachingInstitute.Api\obj\Debug\net8.0\CoachingInstitute.Api.sourcelink.json
