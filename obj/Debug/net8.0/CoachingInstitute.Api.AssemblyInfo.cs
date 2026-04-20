@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoachingInstitute.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8f75cd7277431574b1e759187a2e18ab6201661")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+addd9ad8d65fbd7b8e908e6ad47f20a66b7acd32")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoachingInstitute.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoachingInstitute.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

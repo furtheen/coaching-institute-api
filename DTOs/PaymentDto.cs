@@ -4,9 +4,8 @@ namespace CoachingInstitute.Api.DTOs;
 
 public class CreateOrderDto
 {
-    [Required]
     [Range(1, int.MaxValue)]
-    public int EnrollmentId { get; set; }
+    public int? EnrollmentId { get; set; }
 
     [Required]
     [Range(1, int.MaxValue)]

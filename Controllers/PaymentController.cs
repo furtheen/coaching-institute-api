@@ -28,13 +28,14 @@ public class PaymentController(IPaymentService paymentService, IConfiguration co
         }
 
         var client = new RazorpayClient(keyId, keySecret);
+        var enrollmentId = dto.EnrollmentId ?? 0;
 
         var options = new Dictionary<string, object>
         {
             { "amount", dto.Amount * 100 }, // Razorpay expects amount in paisa
             { "currency", "INR" },
-            { "receipt", $"enr_{dto.EnrollmentId}_{Guid.NewGuid():N}" },
-            { "notes", new Dictionary<string, string> { { "enrollmentId", dto.EnrollmentId.ToString() } } }
+            { "receipt", $"enr_{enrollmentId}_{Guid.NewGuid():N}" },
+            { "notes", new Dictionary<string, string> { { "enrollmentId", enrollmentId.ToString() } } }
         };
 
         var order = client.Order.Create(options);
